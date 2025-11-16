@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/oo.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Découvrez Nos bouquets</h1>
+    <p>
+        Nous proposons une large sélection de bouquets de fleurs pour toutes vos occasions spéciales : mariages, anniversaires, fêtes ou simplement pour faire plaisir à vos proches.
+    </p>
+    <div class="container"> 
+        <div class="row">
+            <div class="col-md-4">   
+                <article> 
+                    <h3>Bouquet classique</h3>
+                    <div class="card"> 
+                        <img src="/image/images.jpeg" alt="">
+                    </div>   
+                    <div class="d-flex justify-content-center align-items-center vh-50">
+                        <button class="btn btn-primary">Acheter</button>
+                    </div>
+                </article>
+            </div>
+            <div class="col-md-4">    
+                <article> 
+                    <h3>Bouquet parfumé</h3>
+                    <div class="card"> 
+                        <img src="/image/images (2).jpeg" alt="">
+                    </div>
+                    <div class="d-flex justify-content-center align-items-center vh-50">
+                        <button class="btn btn-primary">Acheter</button>
+                    </div>
+                </article>
+            </div>  
+            <div class="col-md-4">  
+                <article> 
+                    <h3>Bouquet de saison</h3>
+                    <div class="card"> 
+                        <img src="/image/téléchargement.jpeg" alt="">
+                    </div>
+                    <div class="d-flex justify-content-center align-items-center vh-50">
+                        <button class="btn btn-primary">Acheter</button>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </div>
+    <style>
+     body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #8dc5e8;
+}
+
+h1 {
+    text-align: center;
+    color: #4c02fa;
+    margin-top: 20px;
+    font-size: 2.5em;
+}
+
+p {
+    text-align: center;
+    color: #000000;
+    font-size: 1.2em;
+    margin: 10px 20px 30px;
+}
+
+.container {
+    width: 90%;
+    max-width: 5000px;
+    margin: 0 auto;
+}
+
+.row {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.col-md-4 {
+    flex: 0 0 30%;
+    max-width: 30%;
+    box-sizing: border-box;
+}
+
+@media screen and (max-width: 768px) {
+    .col-md-4 {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+}
+
+.card {
+    background-color: #1f52c1;
+    border: 10px solid #1422a1;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    padding: 15px;
+    transition: transform 0.5s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 12px rgba(0, 0, 0, 0.15);
+}
+
+article:hover {
+    transform: translateY(-40px);  
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+h3 {
+    font-size: 1.5em;
+    color: #333;
+    margin-bottom: 10px;
+    text-decoration: underline;
+}
+
+.btn {
+    width: 100px;
+}
+
+
+ 
+   
+    </style>
+</body>
+</html>

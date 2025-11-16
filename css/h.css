@@ -1,0 +1,55 @@
+body{
+    background-color: #d19f9f;
+    background-image: url(/image/photo-1604400247036-e0b38afce25c.jpg);
+}
+
+.container {
+
+width: 100%;
+max-width: 400px;
+margin:  auto;
+padding: 20px;
+background-color: #d19f9f;
+border-radius: 10px;
+box-shadow: 20px 20px 9px rgba(0, 0, 0, 0.1);
+margin-top: 123px;
+}
+
+form h1 {
+text-align: center;
+margin-bottom: 20px;
+}
+
+.form-label {
+font-size: 14px;
+margin-bottom: 5px;
+}
+
+.form-control {
+width: 100%;
+padding: 10px;
+margin-bottom: 15px;
+border: 4px solid #ddd;
+border-radius: 10px;
+font-size: 16px;
+
+
+}
+
+.form-control:focus {
+border-color: #0d0c0c;
+}
+
+input[type="submit"] {
+background-color: #333;
+color: white;
+padding: 12px;
+width: 100%;
+border-radius: 4px;
+font-size: 16px;
+cursor:pointer;
+}
+
+input[type="submit"]:hover {
+background-color: #575757;
+}
